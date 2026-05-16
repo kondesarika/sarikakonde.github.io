@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Classified Advertisements</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        .display-page{
+            max-width:1200px;
+            margin:auto;
+            padding:80px 20px;
+        }
+
+        .display-page h1{
+            text-align:center;
+            color:#ff8c42;
+            font-size:3rem;
+            margin-bottom:20px;
+        }
+
+        .display-page p{
+            text-align:center;
+            margin-bottom:50px;
+            color:#6b4b3e;
+        }
+
+        /* CHANNEL BOX */
+        .channel-box{
+            background:rgba(255,255,255,0.7);
+            border-radius:22px;
+            padding:35px;
+            margin-bottom:50px;
+            box-shadow:0 10px 25px rgba(255,178,107,0.15);
+        }
+
+        /* CHANNEL NAME */
+        .channel-box h2{
+            text-align:center;
+            color:#ff8c42;
+            margin-bottom:30px;
+            font-size:2rem;
+        }
+
+        /* IMAGE GALLERY */
+        .channel-gallery{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        /* IMAGES */
+        .channel-gallery img{
+            width:100%;
+            height:250px;
+            object-fit:cover;
+            border-radius:18px;
+            transition:0.4s;
+        }
+
+        /* IMAGE HOVER */
+        .channel-gallery img:hover{
+            transform:scale(1.03);
+            box-shadow:0 10px 20px rgba(255,178,107,0.25);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+
+        <h1>Swapnapurti Creation</h1>
+
+        <ul>
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="about.html#Services">Services</a></li>
+
+            <li><a href="about.html#Contact">Contact</a></li>
+
+            <li><a href="inquiry.html">Inquiry</a></li>
+
+        </ul>
+
+    </nav>
+
+    <!-- PAGE -->
+    <section class="display-page">
+
+        <h1>Classified Advertisements</h1>
+
+        <p>
+            Professional classified advertisements published across trusted newspaper platforms.
+        </p>
+
+        <!-- CHANNEL 1 -->
+        <div class="channel-box">
+
+            <h2>Times of India</h2>
+
+            <div class="channel-gallery">
+
+                <img src="images/classified1.jpg" alt="">
+                <img src="images/classified2.jpg" alt="">
+                <img src="images/classified3.jpg" alt="">
+
+            </div>
+
+        </div>
+
+        <!-- CHANNEL 2 -->
+        <div class="channel-box">
+
+            <h2>Sakal Newspaper</h2>
+
+            <div class="channel-gallery">
+
+                <img src="images/sclassified1.jpg" alt="">
+                <img src="images/sclassified2.jpg" alt="">
+                <img src="images/sclassified3.jpg" alt="">
+
+            </div>
+
+        </div>
+
+        <!-- CHANNEL 3 -->
+        <div class="channel-box">
+
+            <h2>Lokmat</h2>
+
+            <div class="channel-gallery">
+
+                <img src="images/lclassified1.jpg" alt="">
+                <img src="images/lclassified2.jpg" alt="">
+                <img src="images/lclassified3.jpg" alt="">
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+
+        © 2026 Swapnapurti Creation | All Rights Reserved
+
+    </footer>
+
+</body>
+
+</html>

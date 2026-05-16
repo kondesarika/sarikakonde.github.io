@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Newspaper Advertisements</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+.service-page{
+max-width:1200px;
+margin:auto;
+padding:80px 20px;
+}
+
+.service-page h1{
+text-align:center;
+color:#ff8c42;
+margin-bottom:20px;
+font-size:3rem;
+}
+
+.service-page p{
+text-align:center;
+margin-bottom:50px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-bottom:40px;
+}
+
+.gallery img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:18px;
+transition:0.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.03);
+}
+
+/* BUTTON SECTION */
+.button-box{
+display:flex;
+justify-content:center;
+gap:20px;
+margin-bottom:60px;
+flex-wrap:wrap;
+}
+
+/* BUTTON */
+.media-btn{
+padding:14px 35px;
+border:none;
+border-radius:12px;
+background:linear-gradient(45deg,#ffb26b,#ff8c42);
+color:white;
+font-size:18px;
+font-weight:500;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 6px 15px rgba(255,178,107,0.2);
+}
+
+/* HOVER */
+.media-btn:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 20px rgba(255,178,107,0.3);
+}
+
+.info-box{
+background:rgba(255,255,255,0.7);
+padding:40px;
+border-radius:20px;
+margin-bottom:40px;
+}
+
+.info-box h2{
+color:#ff8c42;
+margin-bottom:20px;
+}
+
+.info-box li{
+margin-bottom:15px;
+line-height:1.7;
+color:#5a3b2e;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h1>Swapnapurti Creation</h1>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html#Services">Services</a></li>
+<li><a href="about.html#Contact">Contact</a></li>
+<li><a href="inquiry.html">Inquiry</a></li>
+</ul>
+
+</nav>
+
+<section class="service-page">
+
+<h1>Newspaper Advertisements</h1>
+
+<p>
+Creative newspaper advertisements designed to reach maximum audiences effectively.
+</p>
+
+<!-- IMAGES -->
+<div class="gallery">
+
+<img src="images/news1.jpg" alt="">
+<img src="images/news2.jpg" alt="">
+<img src="images/news3.jpg" alt="">
+<img src="images/news4.jpg" alt="">
+
+</div>
+
+<!-- BUTTONS -->
+<div class="button-box">
+
+<a href="display-ads.html">
+
+    <button class="media-btn">
+        Display Advertisement
+    </button>
+
+</a>
+
+<a href="classified-ads.html">
+<button class="media-btn">
+Classified  Advertisement
+</button>
+
+</a>
+
+<a href="lineage-ads.html">
+
+<button class="media-btn">
+Lineages  Advertisement
+</button>
+
+</a>
+</div>
+
+<!-- IMPORTANCE -->
+<div class="info-box">
+
+<h2>Why Newspaper Advertising Is Important</h2>
+
+<ul>
+
+<li>Provides strong local audience reach.</li>
+
+<li>Builds credibility and trust among readers.</li>
+
+<li>Cost-effective marketing for businesses.</li>
+
+<li>Targets specific cities and demographics.</li>
+
+<li>Creates long-lasting brand visibility.</li>
+
+</ul>
+
+</div>
+
+<!-- WHY CHOOSE US -->
+<div class="info-box">
+
+<h2>Why Choose Swapnapurti Creation</h2>
+
+<ul>
+
+<li>Creative newspaper ad designs.</li>
+
+<li>Affordable publication planning.</li>
+
+<li>Strong media network support.</li>
+
+<li>Fast and professional ad execution.</li>
+
+<li>High-quality branding solutions.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Swapnapurti Creation | All Rights Reserved
+</footer>
+
+</body>
+
+</html>
